@@ -1,0 +1,5 @@
+user,days,mean_signal,share_days_signal_below_60,static_alarm_days,adaptive_alarm_days,adaptive_lockouts,ewma_alarm_days
+BBS0422,410,23.8,0.963,395,404,136,410
+BIS0247,352,25.9,0.983,346,351,115,351
+KMB0922,351,34.2,0.977,343,349,112,350
+OCS0865,346,42.4,0.751,260,310,78,306

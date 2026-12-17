@@ -1,0 +1,10 @@
+scenario,system,insiders,caught,share_attack_days_alarmed,median_days_to_first_alarm,median_window_days
+1,Adaptive,30,27,0.583,0.0,6.0
+1,EWMA,30,17,0.221,2.0,6.0
+1,Static,30,30,0.613,0.0,6.0
+2,Adaptive,30,30,0.818,0.0,40.0
+2,EWMA,30,30,0.824,1.0,40.0
+2,Static,30,30,0.699,0.0,40.0
+3,Adaptive,10,8,0.4,0.0,2.0
+3,EWMA,10,0,0.0,,2.0
+3,Static,10,10,0.5,0.0,2.0

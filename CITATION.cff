@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "Adaptive trust scoring for Zero Trust Architecture inspired by proprietary trading risk management: code, notebook and results"
+type: software
+authors:
+  - family-names: Gunawardana
+    given-names: Seth Nisala
+version: "1.0.0"
+date-released: "2026-12-18"
+license: MIT
+repository-code: "https://github.com/sethgunawardana02/adaptive-trust-zta"
+keywords:
+  - zero trust
+  - trust scoring
+  - insider threat
+  - CMU CERT r4.2

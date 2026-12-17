@@ -1,0 +1,13 @@
+metric,contrast,point,mean,ci_low_2.5,ci_high_97.5
+AUC,adaptive minus static,0.0116,0.0119,-0.0015,0.0265
+AUC,ewma minus static,0.0281,0.0285,0.0163,0.0436
+AUC,adaptive minus ewma,-0.0165,-0.0166,-0.0307,-0.005
+F1,adaptive minus static,0.0582,0.0623,0.0292,0.1117
+F1,ewma minus static,0.0433,0.0467,0.015,0.0959
+F1,adaptive minus ewma,0.0149,0.0156,-0.0014,0.0352
+recall_1pctFPR,adaptive minus static,0.2111,0.1874,0.1157,0.2445
+recall_1pctFPR,ewma minus static,0.1796,0.1797,0.1151,0.2177
+recall_1pctFPR,adaptive minus ewma,0.0315,0.0076,-0.0374,0.0429
+insiders_caught_share,adaptive minus static,-0.0714,-0.073,-0.1397,-0.0167
+insiders_caught_share,ewma minus static,-0.3286,-0.3292,-0.4352,-0.2168
+insiders_caught_share,adaptive minus ewma,0.2571,0.2561,0.1667,0.3404
